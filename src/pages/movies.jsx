@@ -1,11 +1,15 @@
+import MoviesBanner from '@/sections/MoviesBanner'
+import Collections from '@/sections/Collections'
+
 export const metadata = {
   title: 'Movies & Shows',
 }
 
-export default function () {
+export default () => {
   return (
     <>
-      <h1>Фильмы</h1>
+      <MoviesBanner />
+      <Collections />
     </>
   )
 }
